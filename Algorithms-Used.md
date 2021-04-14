@@ -8,3 +8,4 @@ For adding a new transaction -
 1. Add funds route use the user_id to search for the respective row in the personal wallet table.
 2. Increment the balance by the amount and store the same.
 3. Record the transaction - values at that time and after the update.
+4. Do not let the foreign key violate - Update the balance on personal_wallet table first.
